@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketplace-image-handoff"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+py-modules = [
+    "infrai_client",
+    "marketplace_models",
+    "marketplace_service",
+    "media_storage",
+    "seller_asset_pipeline",
+]
